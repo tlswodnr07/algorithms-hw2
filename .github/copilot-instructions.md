@@ -11,3 +11,9 @@
   new behavior and run `make test` after code changes.
 - Keep Git work on `feature/<issue>-<short-name>` branches, merge completed work into
   `develop`, and use commit messages in the form `Step N: description (#issue)`.
+
+- When reviewing code for rule violations, check `src/` for dict and set literals,
+  comprehensions, constructors, and calls to the built-in `hash()`. Check that
+  `Shortener` still encodes a sequential ID and that the server escapes URL text
+  before rendering HTML. Report findings by file and line and fix only confirmed
+  violations.
