@@ -20,7 +20,7 @@
 
 ## 4. 단축기
 
-`Shortener.shorten(url)`은 절대 HTTP/HTTPS URL(호스트 이름 포함)을 받아 문자열 코드를 반환한다. 같은 URL을 다시 넣으면 같은 코드를 반환한다. 유효하지 않은 URL에는 `ValueError`를 낸다. 생성자의 `table_factory`로 체이닝과 선형 탐지 중 구현을 선택할 수 있다.
+`Shortener.shorten(url)`은 절대 HTTP/HTTPS URL(호스트 이름 포함)을 받아 문자열 코드를 반환한다. 같은 URL을 다시 넣으면 같은 코드를 반환한다. 유효하지 않은 URL에는 `ValueError`를 낸다. 생성자의 `table_factory`로 체이닝과 선형 탐지 중 구현을 선택할 수 있다. 예를 들어 `ftp://example.com`은 HTTP나 HTTPS 주소가 아니므로 `ValueError`가 발생한다.
 `Shortener.expand(code)`는 원래 URL을 반환한다. 등록되지 않은 코드는 `KeyError`다. 코드는 순차 정수의 base62 인코딩이며 URL 내용이나 해시값으로부터 만들지 않는다.
 
 ## 5. 웹 서버
