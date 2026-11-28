@@ -17,3 +17,4 @@
   `Shortener` still encodes a sequential ID and that the server escapes URL text
   before rendering HTML. Report findings by file and line and fix only confirmed
   violations.
+- Run `make test` before merging a feature branch into `develop`.
